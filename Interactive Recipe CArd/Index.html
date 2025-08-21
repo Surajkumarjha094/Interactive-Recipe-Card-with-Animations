@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chocolate Cake Recipe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="recipe-card">
+    <h1 class="title">🍫 Chocolate Cake</h1>
+    <img src="images/chocolate-cake.jpg" alt="Chocolate Cake" class="recipe-image">
+
+    <!-- Preparation and Serving Info -->
+    <div class="info">
+      <span>⏱ Prep Time: 45 mins</span>
+      <span>👥 Serves: 6</span>
+    </div>
+
+    <!-- Toggleable Sections -->
+    <button class="toggle-btn" id="toggleIngredients">Show Ingredients</button>
+    <ul class="ingredients hidden">
+      <li>2 cups flour</li>
+      <li>1 cup sugar</li>
+      <li>1/2 cup cocoa powder</li>
+      <li>1 cup milk</li>
+      <li>2 eggs</li>
+      <li>1 tsp vanilla extract</li>
+      <li>1 tsp baking powder</li>
+    </ul>
+
+    <button class="toggle-btn" id="toggleSteps">Show Steps</button>
+    <ol class="steps hidden">
+      <li>Preheat oven to 180°C (350°F).</li>
+      <li>Mix dry ingredients in a bowl.</li>
+      <li>Add eggs, milk, and vanilla. Stir well.</li>
+      <li>Pour batter into greased baking dish.</li>
+      <li>Bake for 30–35 minutes.</li>
+      <li>Allow to cool, then serve.</li>
+    </ol>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Cooking Controls -->
+    <div class="controls">
+      <button class="action-btn" id="startCooking">Start Cooking</button>
+      <button class="action-btn" id="nextStep" disabled>Next Step</button>
+    </div>
+    
+    <!-- Timer -->
+    <div class="timer" id="timer">⏳ 45:00</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
